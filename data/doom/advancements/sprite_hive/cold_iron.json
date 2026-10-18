@@ -9,66 +9,15 @@
         "hidden": true
     },
     "criteria": {
-        "is_sprite_glim": {
-            "trigger": "origins:chose_origin",
-            "conditions": {
-                "origin": "doom:fey/glim"
-            }
-        },
-        "is_sprite_lady": {
-            "trigger": "origins:chose_origin",
-            "conditions": {
-                "origin": "doom:fey/lady"
-            }
-        },
-        "is_sprite_countess": {
-            "trigger": "origins:chose_origin",
-            "conditions": {
-                "origin": "doom:fey/countess"
-            }
-        },
-        "is_sprite_princess": {
-            "trigger": "origins:chose_origin",
-            "conditions": {
-                "origin": "doom:fey/princess"
-            }
-        },
-        "is_sprite_queen": {
-            "trigger": "origins:chose_origin",
-            "conditions": {
-                "origin": "doom:fey/queen"
-            }
-        },
-        "wears_iron_helmet": {
+        "is_fey": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
-                "player": {
-                    "condition": "minecraft:entity_properties",
-                    "entity": "this",
-                    "equipment": {
-                        "head": {
-                            "items": [
-                                "minecraft:iron_helmet"
-                            ]
-                        }
+                "player": [
+                    {
+                        "condition": "minecraft:reference",
+                        "name": "doom:origins/is_fey"
                     }
-                }
-            }
-        },
-        "wears_iron_chestplate": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "player": {
-                    "condition": "minecraft:entity_properties",
-                    "entity": "this",
-                    "equipment": {
-                        "chest": {
-                            "items": [
-                                "minecraft:iron_chestplate"
-                            ]
-                        }
-                    }
-                }
+                ]
             }
         },
         "wears_iron_leggings": {
@@ -378,11 +327,7 @@
     },
     "requirements": [
         [
-            "is_sprite_glim",
-            "is_sprite_lady",
-            "is_sprite_countess",
-            "is_sprite_princess",
-            "is_sprite_queen"
+            "is_fey"
         ],
         [
             "wears_iron_helmet",

@@ -1,0 +1,30 @@
+{
+    "condition": "minecraft:any_of",
+    "terms": [
+        {
+            "condition": "origins:origin",
+            "origin": "doom:fey/glim",
+            "layer": "origins:origin"
+        },
+        {
+            "condition": "origins:origin",
+            "origin": "doom:fey/lady",
+            "layer": "origins:origin"
+        },
+        {
+            "condition": "origins:origin",
+            "origin": "doom:fey/countess",
+            "layer": "origins:origin"
+        },
+        {
+            "condition": "origins:origin",
+            "origin": "doom:fey/princess",
+            "layer": "origins:origin"
+        },
+        {
+            "condition": "origins:origin",
+            "origin": "doom:fey/queen",
+            "layer": "origins:origin"
+        }
+    ]
+}
