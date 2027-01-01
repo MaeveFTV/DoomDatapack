@@ -1,0 +1,17 @@
+{
+    "name": "Spiderling",
+    "description": "Placeholder for future information.",
+    "icon": "abyssal_decor:dangling_web_item",
+
+    "order": 1,
+    "impact": 0,
+
+    "powers": [
+
+    ],
+    "upgrades": [
+
+    ],
+
+    "unchoosable": false
+}

@@ -1,0 +1,17 @@
+{
+    "name": "The Wanderer",
+    "description": "You're a lone wanderer, accompanied by friends others insist are imaginary.",
+    "icon": "cataclysm:sturdy_boots",
+
+    "order": 1,
+    "impact": 0,
+
+    "powers": [
+
+    ],
+    "upgrades": [
+
+    ],
+
+    "unchoosable": false
+}
